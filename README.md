@@ -4,6 +4,8 @@
 
 This repo downloads [MantisV2](https://huggingface.co/paris-noah/MantisV2) ([code](https://github.com/vfeofanov/mantis)), a time-series classification foundation model, and inspects the kernels of its two `Conv1d` layers (256 kernels of 41 taps each). It finds the filter-like kernels, fits a Gabor function to each, and ranks them by how Gabor-like they are.
 
+This is a hobby project, started as part of an application to the [IMI AI/ML Fellowship](https://apply.workable.com/imachines/j/8FF70BA7C5/), research topic [*Making learned programs explicit*](https://www.imachines.com/imi-ai-ml-fellowships-2025-2026-high-risk-research#research-topic-making-learned-programs-explicit).
+
 ![Top 40 most Gabor-like kernels of MantisV2](assets/best40_gabor_kernels.gif)
 
 Each frame shows one kernel (left, with its fitted Gabor dashed) and both power spectra (right), from the most to the least Gabor-like of the top 40.
