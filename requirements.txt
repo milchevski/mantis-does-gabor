@@ -1,0 +1,8 @@
+# Tested with Python 3.9.6 on macOS (CPU)
+mantis-tsfm==1.0.0
+torch==2.8.0
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+pillow==11.3.0
+huggingface_hub==1.8.0

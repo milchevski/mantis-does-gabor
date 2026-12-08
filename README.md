@@ -18,10 +18,21 @@ Each frame shows one kernel (left, with its fitted Gabor dashed) and both power 
 
 What comes out: the first conv layer's best Gabor-like filters are sharp high-pass impulses at a fixed position, while the second layer's are low- and mid-band wavelets and multi-cycle oscillations. A few slow, ramp-like kernels are matched almost perfectly by very wide, low-frequency Gabors.
 
+## Setup
+
+Create a virtual environment and install the pinned dependencies (tested with Python 3.9 on macOS, CPU only):
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+PyTorch is a large download (several hundred MB).
+
 ## Usage
 
 ```bash
-pip install mantis-tsfm matplotlib scipy
 python download_mantis.py              # downloads the weights and runs a smoke test
 python gabor_top_kernels.py 40 --gif   # writes best40_gabor_kernels.png and .gif
 ```

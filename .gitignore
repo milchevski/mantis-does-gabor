@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets (none needed, but never commit them)
+.env
+
+# Generated outputs (the README GIF lives in assets/)
+/best*_gabor_kernels.png
+/best*_gabor_kernels.gif
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
