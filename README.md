@@ -9,6 +9,7 @@ This is a hobby project, started as part of an application to the [IMI AI/ML Fel
 ![Top 40 most Gabor-like kernels of MantisV2](assets/best40_gabor_kernels.gif)
 
 Each frame shows one kernel (left, with its fitted Gabor dashed) and both power spectra (right), from the most to the least Gabor-like of the top 40.
+All 40 on one page: [assets/best40_gabor_kernels.png](assets/best40_gabor_kernels.png).
 
 ## The idea
 
